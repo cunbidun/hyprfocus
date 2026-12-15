@@ -5,7 +5,6 @@
 #include <hyprland/src/config/values/types/FloatValue.hpp>
 #include <hyprland/src/config/values/types/StringValue.hpp>
 #include <hyprland/src/plugins/PluginAPI.hpp>
-#include <hyprlang.hpp>
 
 void IFocusAnimation::init(HANDLE pHandle, std::string animationName) {
   m_szAnimationName = animationName;

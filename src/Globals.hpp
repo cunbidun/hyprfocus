@@ -2,7 +2,6 @@
 
 #include "Log.hpp"
 #include <hyprland/src/plugins/PluginAPI.hpp>
-#include <hyprlang.hpp>
 
 // inline std::string g_sInBezier;
 // inline float g_fInSpeed;

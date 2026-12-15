@@ -1,6 +1,5 @@
 #pragma once
 
-#include <hyprlang.hpp>
 #define WLR_USE_UNSTABLE
 
 #include <hyprland/src/config/ConfigValue.hpp>

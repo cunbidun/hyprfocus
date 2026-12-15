@@ -55,7 +55,7 @@ void CShrink::onWindowFocus(PHLWINDOW pWindow, HANDLE pHandle) {
           *realPosition = ORIGINAL_POS;
           *realSize = ORIGINAL_SIZE;
         } else {
-          g_layoutManager->recalculateMonitor(w->m_monitor.lock());
+          Layout::mgr()->recalculateMonitor(w->m_monitor.lock());
         }
 
         realSize->setCallbackOnEnd(nullptr);
